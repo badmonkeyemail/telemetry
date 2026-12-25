@@ -1,0 +1,23 @@
+{
+  "server": {
+    "http_listen": "0.0.0.0:8080",
+    "ingress_queue_size": 8192,
+    "shutdown_timeout": "10s"
+  },
+  "stations": [
+    {
+      "id": "station-a",
+      "listen": "0.0.0.0:10001",
+      "prefix_bytes": 16,
+      "frame_length": 1024,
+      "read_buffer_bytes": 4194304
+    },
+    {
+      "id": "station-b",
+      "listen": "0.0.0.0:10002",
+      "prefix_bytes": 16,
+      "frame_length": 1024,
+      "read_buffer_bytes": 4194304
+    }
+  ]
+}
